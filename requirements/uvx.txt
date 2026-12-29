@@ -1,5 +1,5 @@
-commitizen==4.20.1
+commitizen==4.21.2
 pre_commit==4.7.0
-prek==0.6.1
-pylint==4.2.0
-tox==4.69.1
+prek==0.6.2
+pylint==4.2.1
+tox==4.71.1
